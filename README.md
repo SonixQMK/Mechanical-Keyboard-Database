@@ -13,6 +13,7 @@ Read them here: [Click on this](https://github.com/SonixQMK/Mechanical-Keyboard-
   | -------- | ----- | ---- | ----------- | ---- | ---- | --------- | ------- | -------- | -------------------------------------------------------------------------------------- |
   | Redragon | K583  | ?    | SN32F268    | No   |      | RGB       | No      | No       | [Here](http://www.keyboard-layout-editor.com/#/gists/6a9dc51ff1d85ed903a189ab8cdde281) |
   | Redragon | K585  | ?    | SN32F268    | No   |      | RGB       | All     | No       | [Here](http://www.keyboard-layout-editor.com/#/gists/8eac8002c2866278d45ddfb863a33a24) |
+  | E-Yooso  | K700  | VS11K16A | SN32F268 |      |      | RGB       |         | No       |                                                                                        |
   |          |       |      |             |      |      |           |         |          |                                                                                        |
 </details>
 
