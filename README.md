@@ -101,6 +101,14 @@ Read them here: [Click on this](https://github.com/SonixQMK/Mechanical-Keyboard-
   | Keychron      | K2      | VS11K09A-1 | SN32F248B   | No   |      | RGB       | All     | Bluetooth 5.1           | [Here](http://www.keyboard-layout-editor.com/#/gists/24d293cad6cedaf6be937016c4f02311) |
   | Royal Kludge  | RK84    | ?          | SN32F248B   | No   |      | RGB       | All     | Bluetooth 5.1 & 2.4 GHz | [Here](http://www.keyboard-layout-editor.com/#/gists/be675867e0d684b31418a4179be5f231) |
   |               |         |            |             |      |      |           |         |                         |                                                                                        |
+
+  ## 85 Keys
+
+  | Brand | Model            | MCU        | Rebrand MCU | QMK | Link                                                                                  | Backlight | Hotswap | Wireless                | KLE                                                                                    |
+  | ----- | ---------------- | ---------- | ----------- | --- | ------------------------------------------------------------------------------------- | --------- | ------- | ----------------------- | -------------------------------------------------------------------------------------- |
+  | Kisnt | KN85             | HFD1101KBA | SN32F248B   | WIP | [Here](https://github.com/jasonfen/qmk_firmware/tree/kisnt-kn85/keyboards/kisnt/kn85) | RGB       | All     | Bluetooth 5.0 & 2.4 GHz | [Here](http://www.keyboard-layout-editor.com/#/gists/c6f1da0f5cb12006b4d8d48f499d0af1) |
+  | Kisnt | KN85 (05AC:024F) | HFD1101KBA | SN32F240    | No  |                                                                                       | RGB       | All     | Bluetooth 5.0 & 2.4 GHz | [Here](http://www.keyboard-layout-editor.com/#/gists/c6f1da0f5cb12006b4d8d48f499d0af1) |
+  |       |                  |            |             |     |                                                                                       |           |         |                         |                                                                                        |
 </details>
 
 ## 80% Layout (TKL)
